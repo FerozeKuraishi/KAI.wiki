@@ -24,6 +24,8 @@ A model that writes code and then grades its own code is still inside its own te
 
 <img src="https://github.com/FerozeKuraishi/KAI/raw/main/docs/assets/kai-creed.svg" width="100%" alt="The creed. Every illusion is built from what you already believe. A passing test is the illusion agreeing with itself. Correct is not what you accept; it is what survives being questioned. The caster cannot be the one who breaks the spell. Show the seam, or say you could not find it; never pretend there was none. Knowing where your sight ends is also a kind of sight.">
 
+For an audio overview and more detail, open the [KAI notebook](https://notebook.google.com/notebook/e49a6123-6b1e-4ebe-b119-1fb961f686d8) in NotebookLM.
+
 The full text is in [GENESIS.md](https://github.com/FerozeKuraishi/KAI/blob/main/GENESIS.md). The naming decision is recorded in [ADR 0001](https://github.com/FerozeKuraishi/KAI/blob/main/docs/adr/0001-project-identity-and-naming.md).
 
 <sub>KAI's name is inspired by genjutsu and its release, *kai* (解), in Masashi Kishimoto's *Naruto*. The lines on this page were written for KAI; they are not quotations.</sub>

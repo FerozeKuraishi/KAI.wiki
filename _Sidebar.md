@@ -9,6 +9,9 @@
 - 04 · [[Verdicts]]
 - 05 · [[Quick Start]]
 
+**GO DEEPER**
+- 🎧 [Audio overview](https://notebook.google.com/notebook/e49a6123-6b1e-4ebe-b119-1fb961f686d8)
+
 **THE MANUAL**
 - [[Capabilities]]
 - [[API Reference]]

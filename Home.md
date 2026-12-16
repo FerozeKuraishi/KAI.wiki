@@ -12,6 +12,9 @@ with the scope and assumptions of every answer spelled out.
 
 AI-generated code arrives fluent and confident. The tests pass, the reviewer nods, and the diff looks like every other diff that turned out fine. Tests show that code works on the inputs someone thought to try. KAI checks it against a specification for **every input the model covers**, and when the property fails, it hands back the input that breaks it.
 
+> [!TIP]
+> **🎧 Listen first.** The [KAI notebook](https://notebook.google.com/notebook/e49a6123-6b1e-4ebe-b119-1fb961f686d8) has an audio overview of the project and more detail on its sources, in NotebookLM.
+
 ## The path
 
 | | Chapter | Read |
